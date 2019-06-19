@@ -9,10 +9,10 @@
 <li>Defined as 4 x the standard deviation of the data</li>
 <li>Approximately 4 * the RMS value<\li>
 <li>sqrt(2) times the crest-to-trough distance, assuming the wave is sinusoidal</li>
-
+</ul>
 <h3>Sig Wave Height - old definition</h3>
 <ul>
 <li>Mean of the largest third of waves</li>
 <li>May not be too useful when we also have the new definition</li>
-
+</ul>
 
